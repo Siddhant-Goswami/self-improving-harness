@@ -98,4 +98,4 @@ After a run, `improve-log.md` in your agent folder has every round and its score
 
 ## Where the idea comes from
 
-[Harness²](https://github.com/google-research/harness2) from Google Research runs this kind of loop on coding benchmarks: the model stays the same and a second model rewrites the files around it. This repository is a small rebuild for teaching, written from scratch, and shares no code with it. When I tested Harness² (commit 6868817) it kept a change that made the answer worse, so this version adds a gate: the new files are compared with the old ones before anything is kept.
+[Harness²](https://github.com/google-research/harness2) from Google Research runs this kind of loop on benchmarks: the model stays the same and a second model rewrites the files around it. This repository is a small rebuild for teaching, written from scratch, and shares no code with it. When I tested Harness² (commit 6868817) it kept a change that made the answer worse, so this version adds a gate: the new files are compared with the old ones before anything is kept.
