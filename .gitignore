@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+improve-log.md
+improve-record.md
+.env
